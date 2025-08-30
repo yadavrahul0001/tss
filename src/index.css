@@ -1,0 +1,256 @@
+/* Navbar links styling */
+.links a {
+    color: #000;
+    text-decoration: none;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* overflow-x: hidden; */
+    
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    /* background-color: #FD2C2A; */
+
+}
+canvas{
+    pointer-events: none; /* Prevent interaction with canvas elements */
+    transition: all 1s ease-out;
+    background-color: transparent !important;
+    background: transparent !important;
+}
+.canvas-container0,
+.canvas-container1,
+.canvas-container2,
+.canvas-container3,
+.canvas-container4,
+.canvas-container5,
+.canvas-container6 {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+
+}
+.navContainer{
+    
+    transition: all 0.1s ease-out;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 2px solid #F1EDED;
+    height: 50px;
+    
+}
+.links a{
+    height: 100%;
+    padding-top: 18px;
+    /* padding-bottom: 12px; */
+    /* border-bottom: 2px solid black; */
+    
+}
+.links a::after {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 2px; /* line thickness */
+  background: black;
+  margin-top: 14px;
+  transition: width 0.3s ease; /* smooth transition */
+}
+.links a:hover::after {
+  width: 100%;
+}
+.logo{
+    font-size: 15px;
+    font-weight: 500;
+    color: black;
+}
+.links{
+    display: flex;
+    gap: 25px;
+}
+.content{
+    width: 25%;
+    margin-left: 25%;
+    margin-top: 3%;
+}
+.main{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.scroll{
+    margin-top: 20px;
+}
+.bigLogo{
+    font-size: 230px;
+    padding: 20px;
+    margin-top: 10%;
+    /* mix-blend-mode: difference; */
+}
+
+.container1-content {
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    margin-top: 10%;
+}
+.left{
+    width: 50%;
+    height: 100%;
+    padding-left: 28%;
+    font-size: large;
+}
+.right{
+    width: 24%;
+    height: 100%;
+    margin-right: 19%;
+}
+.whatwedo{
+
+    font-size: 30px;
+    font-weight: 500;
+    color: black;
+}
+.whatwedo_sub1{
+    padding-top: 40%;
+    margin-bottom: 10%;
+}
+.growing {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    background-color:  #FD2C2A;
+    z-index: -3;
+    border-radius: 50%; /* Optional: make it a circle */
+    display: block;
+    /* mix-blend-mode: difference; */
+    transition: all 0.1s ease-out; /* Smooth transition for movement */
+}
+
+.textHoverElement {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    opacity: 1;
+    background-color: #FD2C2A; 
+    z-index: 2; 
+    border-radius: 50%; /* Optional: make it a circle */
+    pointer-events: none; /* Prevent interaction with this element */
+    transition: all 0.1s ease-out; /* Smooth transition for movement */
+
+}
+hr{
+    border: none;
+    height: 1px;
+    background-color: #F02A28;
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* text Animation */
+.textAnimation{
+    height: 100%;
+    width: 100%;
+    /* background-color: #F02A28; */
+}
+.textAnimation1,
+.textAnimation2,
+.textAnimation3 {
+    /* position: absolute; */
+    /* display: flex; */
+    width: 100%;
+    height: 33%;
+    /* background-color: #F1EDED; */
+    /* pointer-events: none; */
+
+}
+
+.textAnimation1Left,
+.textAnimation2Left,
+.textAnimation3Left{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    /* background-color: blue; */
+    pointer-events: none;
+}
+
+.textAnimation1Left {
+    left: 20px;
+    font-size: 20vh;
+
+}
+
+.textAnimation1Right {
+    position: absolute;
+    width: 25%;
+    right: 17vw;
+    top: 50px;
+}
+
+.textAnimation2Left {
+    left: 20px;
+    font-size: 20vh;
+}
+
+.textAnimation2Right {
+    position: absolute;
+    width: 25%;
+    right: 17vw;
+    top: 39%;
+}
+
+.textAnimation3Left {
+    left: 20px;
+    font-size: 20vh;
+}
+
+.textAnimation3Right {
+    position: absolute;
+    width: 25%;
+    right: 17vw;
+    top: 74%;
+}
+
+.textAnimation1Left span,
+.textAnimation2Left span,
+.textAnimation3Left span {
+    display: inline-block;
+    /* background-color: white; */
+}
+
+.rolesSection {
+    margin-top: 10%;
+}
+
+.roleHeading {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-left: 2%;
+}
+.line{
+    height: 1px;
+}
+img{
+    height: 20px;
+    width: 20px;
+    
+    scale: 0;
+    opacity: 0;
+}

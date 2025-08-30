@@ -1,0 +1,37 @@
+.roleBox {
+    height: 6vh;
+    padding: 10px 30vw;
+    font-size: large;
+    font-weight: 40; 
+}
+
+.roleBox {
+    position: relative;
+    overflow: hidden;
+    color: black !important;
+    background: transparent;
+    transition: color 0.2s;
+}
+
+.roleBox:hover {
+    color: white !important;
+}
+
+.roleBox::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0.8px;
+    background: rgb(35, 34, 34);
+    transition: height 0.3s ease-out;
+    z-index: -1;
+    /* pointer-events: none; */
+}
+
+.roleBox:hover::after {
+    height: 100%;
+    
+}
+
